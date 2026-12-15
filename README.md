@@ -61,8 +61,11 @@ PWA なのでホーム画面に追加すればネイティブアプリのよう�
 | ID | 名前 | カウンター数 | エントリ数 | 説明 |
 |----|------|:-----------:|:---------:|------|
 | `frlg` | ポケモン FRLG | 6 | 387 | ファイアレッド・リーフグリーンの努力値トレーニング |
-| `workout` | 筋トレ Volume Tracker | 6 | 44 | 部位別の週間トレーニングボリューム管理 |
+| `workout` | 筋トレ Volume Tracker | 6 | 78 | 週間トレーニングボリュームを部位別に管理 |
+| `dnd5e-xp` | D&D 5e XP トラッカー | 1 | 334 | SRD 5.1 モンスターデータで D&D 5 版の経験値を管理 |
 | `study` | 勉強トラッカー | 5 | 31 | 教科別の学習量を可視化・管理 |
+| `birding` | バードウォッチング Life List | 5 | 186 | 日本の野鳥観察ライフリストを生息環境別に記録 |
+| `jlpt` | JLPT 学習トラッカー | 5 | 30 | 日本語能力試験の学習進捗をスキル別に管理 |
 
 ## プリセットを作りたい方へ
 
@@ -81,7 +84,10 @@ PWA なのでホーム画面に追加すればネイティブアプリのよう�
 presets/
   frlg/preset.json         # ポケモン FRLG
   workout/preset.json      # 筋トレ
+  dnd5e-xp/preset.json     # D&D 5e XP
   study/preset.json        # 勉強
+  birding/preset.json      # バードウォッチング
+  jlpt/preset.json         # JLPT 学習
 schema/
   preset.schema.json       # プリセットの JSON Schema
   registry.schema.json     # レジストリの JSON Schema

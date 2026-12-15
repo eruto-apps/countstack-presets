@@ -59,9 +59,12 @@ As a PWA, you can add it to your home screen for a native app-like experience.
 
 | ID | Name | Counters | Entries | Description |
 |----|------|:--------:|:-------:|-------------|
-| `frlg` | Pokemon FRLG | 6 | 387 | Pokemon FireRed/LeafGreen EV training |
-| `workout` | Workout Volume Tracker | 6 | 44 | Weekly training volume by muscle group |
-| `study` | Study Tracker | 5 | 31 | Study sessions by subject |
+| `frlg` | Pokémon FRLG | 6 | 387 | Preset for FireRed & LeafGreen EV training |
+| `workout` | Workout Volume Tracker | 6 | 78 | Track weekly training volume by muscle group |
+| `dnd5e-xp` | D&D 5e XP Tracker | 1 | 334 | Track experience points for D&D 5th Edition using SRD 5.1 monster data |
+| `study` | Study Tracker | 5 | 31 | Track and visualize study volume by subject |
+| `birding` | Birdwatching Life List | 5 | 186 | Track your birding life list by habitat type across Japan |
+| `jlpt` | JLPT Study Tracker | 5 | 30 | Track study progress for the Japanese Language Proficiency Test |
 
 ## Creating a Preset
 
@@ -78,9 +81,12 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the full guide with field definit
 
 ```
 presets/
-  frlg/preset.json         # Pokemon FRLG
+  frlg/preset.json         # Pokémon FRLG
   workout/preset.json      # Workout
+  dnd5e-xp/preset.json     # D&D 5e XP
   study/preset.json        # Study
+  birding/preset.json      # Birdwatching
+  jlpt/preset.json         # JLPT Study
 schema/
   preset.schema.json       # JSON Schema for presets
   registry.schema.json     # JSON Schema for the registry
