@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>countstack-presets</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 560px;
+      width: 100%;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+    p {
+      opacity: 0.85;
+      margin-bottom: 1.5rem;
+    }
+    ul {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+    a {
+      display: block;
+      padding: 0.85rem 1rem;
+      border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+      border-radius: 8px;
+      text-decoration: none;
+      color: inherit;
+    }
+    a:hover {
+      border-color: color-mix(in srgb, currentColor 50%, transparent);
+    }
+    strong {
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+    span {
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>countstack-presets</h1>
+    <p>countstack アプリ向けのプリセットデータを配信するエンドポイントです。</p>
+    <ul>
+      <li>
+        <a href="https://countstack.erutobusiness.workers.dev/">
+          <strong>countstack アプリを開く</strong>
+          <span>https://countstack.erutobusiness.workers.dev/</span>
+        </a>
+      </li>
+      <li>
+        <a href="./registry.json">
+          <strong>registry.json を表示</strong>
+          <span>公開プリセット一覧の JSON</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/eruto-apps/countstack-presets">
+          <strong>GitHub リポジトリ</strong>
+          <span>プリセットの作成方法・PR ガイドライン</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
